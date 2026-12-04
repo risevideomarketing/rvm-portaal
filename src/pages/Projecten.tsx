@@ -225,7 +225,7 @@ function ProjectKaart({ p, taken, onDrag, onOpen }: { p: Project; taken: Task[];
   const pv = p.soort === 'productie' ? projectVoortgang(p, klant, s.projects.filter((x) => x.soort === 'productie' && x.clientId === p.clientId).length === 1) : null
   return (
     <div className="board-card project-kaart" draggable={kan('projecten')} onDragStart={() => onDrag(p.id)} onDragEnd={() => onDrag(null)} onClick={onOpen}>
-      {klant && <div className="muted small">{klant.name}</div>}
+      {klant && <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 8 }}><span className="muted small">{klant.name}</span><span style={{ flex: 'none', opacity: 0.9, marginTop: -2 }} title={klant.name}><MerkLogo merk={s.contacts.find((x) => x.id === klant.contactId)} naam={klant.name} size={22} /></span></div>}
       {!klant && soortVan(p) === 'intern' && <div className="kaart-kop"><MerkLogo merk={p} naam={p.name} size={20} /></div>}
       <div className="board-card-title">{p.name}</div>
       <div className="kaart-labels">
