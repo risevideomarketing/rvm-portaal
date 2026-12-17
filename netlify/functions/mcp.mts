@@ -11,7 +11,7 @@ const TABELLEN = ['tasks', 'contacts', 'clients', 'projects', 'kennisbank', 'opd
 type Tabel = (typeof TABELLEN)[number]
 const OMSCHRIJVING: Record<Tabel, string> = {
   tasks: 'taken (title, deadline YYYY-MM-DD "af vóór", assignee daan/lars/joost, status todo/bezig/klaar, priority hoog/middel/laag, soort, clientId, contactId, projectId)',
-  contacts: 'CRM-contacten (company, name, email, phone, stage koud/gemaild/lead/voorstel/klant/extra/afgehandeld, value, deals[], timeline[])',
+  contacts: 'CRM-contacten (company, name, email, phone, stage koud/gemaild/lead (Lead - Voorstel maken)/wachten (Lead - Wachten)/voorstel/klant/extra/afgehandeld, value, deals[], timeline[])',
   clients: 'klanten met portaal (name, phase, pakket, producties, planning, klantTaken, strippenkaart, links, hulpvragen)',
   projects: 'producties en interne projecten (name, soort productie/intern, fase, clientId, deadline, updates[], notities)',
   kennisbank: 'kennisbank-artikelen (title, category, groep, summary, body[], steps[], notion = Notion-markdown, klant = ook in het portaal)',
