@@ -81,7 +81,7 @@ export interface Task {
 }
 
 /** 'extra' = klant die extra aandacht nodig heeft. 'afgehandeld' staat niet meer in de pipeline, alleen nog bij Alle contacten. */
-export type Stage = 'koud' | 'gemaild' | 'lead' | 'voorstel' | 'klant' | 'extra' | 'afgehandeld'
+export type Stage = 'koud' | 'gemaild' | 'lead' | 'wachten' | 'voorstel' | 'klant' | 'extra' | 'afgehandeld'
 
 export type TimelineKind = 'mail-in' | 'mail-uit' | 'whatsapp' | 'notitie' | 'gesprek'
 
