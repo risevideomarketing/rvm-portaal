@@ -658,7 +658,7 @@ export function OffertesTab({ client, onNaarProject }: { client: Client; onNaarP
   const [open, setOpen] = useState<string | null>(null)
   const contact = s.contacts.find((c) => c.id === client.contactId)
   const offertes = (contact?.deals ?? []).filter((x) => !(x.projectId && s.projects.some((p) => p.id === x.projectId)))
-  const stappen = ['lead', 'gemaild', 'voorstel', 'klant']
+  const stappen = ['lead', 'wachten', 'gemaild', 'voorstel', 'klant']
   const nieuwe = () => {
     const deal: Deal = { id: uid(), titel: '', stage: 'voorstel', value: 0, owner: s.me, createdAt: new Date().toISOString() }
     if (contact) d({ type: 'contact:patch', id: contact.id, patch: { deals: [...(contact.deals ?? []), deal] } })
