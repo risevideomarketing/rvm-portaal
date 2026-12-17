@@ -505,7 +505,7 @@ textarea { width: 100%; resize: vertical; }
 .me-name { color: #fff; font-weight: 500; }
 .proto-banner.live { background: #e6f5ed; color: #1f7a4d; }
 
-.board.pipeline { grid-template-columns: repeat(5, minmax(180px, 1fr)); overflow-x: auto; }
+.board.pipeline { grid-template-columns: repeat(6, minmax(170px, 1fr)); overflow-x: auto; }
 .placeholder-card p { margin: 0; }
 
 /* Snel een taak toevoegen */
