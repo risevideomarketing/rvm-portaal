@@ -129,7 +129,7 @@ export default async (req: Request) => {
       case 'contact': {
         const bedrijf = tekst('bedrijf')
         if (!bedrijf) return fout('bedrijf ontbreekt')
-        const fase = ['koud', 'gemaild', 'lead', 'voorstel', 'klant', 'afgehandeld'].includes(tekst('fase')) ? tekst('fase') : 'koud'
+        const fase = ['koud', 'gemaild', 'lead', 'wachten', 'voorstel', 'klant', 'afgehandeld'].includes(tekst('fase')) ? tekst('fase') : 'koud'
         const c: Contact = { id: id(), company: bedrijf, name: tekst('naam'), role: tekst('functie'), email: tekst('email'), phone: tekst('telefoon'), stage: fase, value: 0, owner: persoon, source: tekst('bron') || 'Claude', website: tekst('website') || undefined, timeline: [] }
         await schrijf('contacts', { id: c.id, data: c })
         return Response.json({ ok: true, contact: { id: c.id, bedrijf, fase } })
