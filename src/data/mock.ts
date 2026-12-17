@@ -142,7 +142,8 @@ export const faseVan = (c: Pick<Client, 'phases' | 'phase'>): Phase => {
 export const STAGES = [
   { key: 'koud', label: 'Koude prospect', kleur: '#6F6E69', bg: '#EDEDEB', kolom: '#F4F4F2' },
   { key: 'gemaild', label: 'Gemaild', kleur: '#2B6E99', bg: '#DCEBF5', kolom: '#EEF5FA' },
-  { key: 'lead', label: 'Lead', kleur: '#7B4FA0', bg: '#EBE2F3', kolom: '#F5F0F9' },
+  { key: 'lead', label: 'Lead - Voorstel maken', kleur: '#7B4FA0', bg: '#EBE2F3', kolom: '#F5F0F9' },
+  { key: 'wachten', label: 'Lead - Wachten', kleur: '#8A6FA8', bg: '#EFE9F5', kolom: '#F8F5FB' },
   { key: 'voorstel', label: 'Voorstel gestuurd', kleur: '#B85F0B', bg: '#FAE3CC', kolom: '#FCF2E8' },
   { key: 'klant', label: 'Akkoord op offerte', kleur: '#3B7354', bg: '#DCEBDF', kolom: '#EEF5EF' },
 ] as const
