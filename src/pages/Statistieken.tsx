@@ -114,7 +114,7 @@ function CrmWidget() {
     <Widget kleur="crm" titel="CRM" icon="crm">
       <div className="results-grid">
         <Tegel label="Outreach" waarde={getal(contactmomenten.length)} onder="mails, WhatsApp en gesprekken, 30 dagen" />
-        <Tegel label="Leads" waarde={getal(aantal('lead') + aantal('gemaild'))} onder={`${aantal('lead')} lead · ${aantal('gemaild')} gemaild`} />
+        <Tegel label="Leads" waarde={getal(aantal('lead') + aantal('wachten') + aantal('gemaild'))} onder={`${aantal('lead')} voorstel maken · ${aantal('wachten')} wachten · ${aantal('gemaild')} gemaild`} />
         <Tegel label="Voorstellen uit" waarde={getal(aantal('voorstel'))} onder={pipeline ? `${euro(pipeline)} p.m.` : undefined} />
         <Tegel label="Klanten" waarde={getal(aantal('klant'))} onder={`${euro(mrr)} p.m.`} />
       </div>
